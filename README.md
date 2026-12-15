@@ -13,7 +13,6 @@ In 2024 I started working for Good Maven, a specialist recruitment firm based in
 - Data security
 - AI safety
 - AI governance
-- BCorp
 - Policy writing
 - Research
 - Analysis and reporting
